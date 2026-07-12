@@ -1,0 +1,326 @@
+****************
+FULL STACK GENERATIVE AI & AGENTIC AI @ 26th June 
+Webinar Link:  https://zoom.us/j/82785694870
+****************
+
+if you are non technical learner , non technical working professional you can attend the  offline mode 
+if working profession online mode 
+7:30am ist -- morning is very good to understand 
+
+1- name of the course 
+		full stack gen ai & agentic ai with python 
+2- my introduceion 
+		k prakash senapati
+		18+ 
+		bcbs client 
+		15 + 
+       you can catch me on linkedin 
+
+3-	 who can join this advanced programme -- we discussed 
+4- without knowing python & ai .. very hard to deep understna about gen ai & agentic ai 
+		api key -- chatbot, rag 
+5- pre requisites
+
+==== 29th 
+I create some ppt for fresher, exper, manager, flm 
+if you have any quation i will speak with after the class 
+demo session i will everything 
+
+demo -- 15yr training experience ( iit, corport, )
+18+ yr working -- | usa (bcbs client) -- | 	morning -- night 
+
+the one who are saying voice is echo i would request please rejoin again
+
+pleas have some patience everyone to understa what am saying 
+	allow 2days -- if you like my session then only continue 
+	if you dont like dont 
+	
+I am seeing everyone question i am answering 
+I will unmure we will discuss 
+
+demo session -- i will explain | new day 
+
+I would humble request you 50 min .. then i will talk you query 
+
+ fs java developer 
+ fs .net developer 
+ full stack genai & agentic ai developer 
+ full stack datasceince develope
+ zerodah foundar nikhil vs ceo -- coding will dead 
+ 
+===== 30th
+
+full stack -->
+	backend 
+	frontend 
+	deployment 
+	
+data -->
+	structure data == supervised learning = labelde data
+			handle == strucutre db = sql db 
+	unstructure data == unsupervised learning == unlabled data 
+			unstructure == nosql db 
+	Reinforcment learning == model trained from environment 
+	
+	
+LONG SHORT TERM MEMORY 
+
+self attention -- one word many meaning 
+llm model hallucination -- llm model confused 
+context engineering 
+gen ai, agentic ai, python, cloude , deployment 
+
+=== 30th
+------ 
+Agenda for today session -->
+------
+
+1- Github Account Creation 
+2- Software Installation
+3- Google classroom enrollment
+4- How to download classnotes from the google classroom 
+
+
+github -- you are create folder in online 
+	no one delate foler until 
+	folder -- repository = repo 
+	every daily task, practicle all the class explanation you can commit in the repo 
+	github -- cicd pipeline 
+				-- docker 
+				-- cloude
+				-- if anybody apply jobs in outside most they will look at your git repo 
+				-- welath is knowledge 
+				
+you have github account & maintain github if not then please do so 
+
+1- google -- github.com -- signup -- login using your exising gmail
+2- setup is ready 
+3- profile -- fill every section given or else leave it 
+4- Company project, resume project -- keep those project in private
+		rest of them , doc, public 
+
+
+1- we successfully create the github repo becuase daily assign , you can commit you folder
+
+2- Software installation 
+prompt -- can you provide cbse 7th grade math page#35 -- chatgpt model fails to response 
+	
+
+3- google colab create by google 
+
+	exten pdf -- .pdf 
+	exten word - .doc 
+	extn of html.  .html
+	extn of xml - xml 
+	image -- .jpg | .jpeg 
+	audio -- .mp3
+	video -- .mp4
+	extesion of pyython .ipynb & .py 
+	
+.ipynb (interative python notebook) 
+.py (python file) 
+
+==== 2nd 
+
+We just done some introduc & demo session since 3 days 
+for the learner who joined 1st time, 2 time, i will take the back up session last 10 min 
+
+as per research python is no.1 programing language in the world 
+
+ agenda for today session -->
+ -
+ 1- python introduction 
+ 2- software installation vs code 
+			i will assing 15min video to download and install anaconda software 
+3- how to download regualar notes from google classroom
+4- question and answer 
+5- back up class 
+			
+=== 
+ 
+how  many of them are fresher ? -- F 
+non tech expere -- NTE 
+tech experence  - TE 
+exper but no code knowledge - ENCK 
+python expert - PE 
+
+
+ software devleper 
+ 
+ AI is not automate job 
+ learner who learning AI he will automate the job 
+ 
+ primitive -- build-in or inbuild 
+		user decalre only 1 value 
+
+non primitive -->
+	build in == list, tupel, set, dict 
+	user define == stack, queue, tree 
+		
+
+all learning everyday you can integrate to your job 
+
+1-- reviese topic 
+2-- introduce to python 
+3- software installation 
+
+top software in the world is vs code 
+we will install all agentic ai ide application on top of vs code  
+
+
+python code is very very easy compare to java, c, c++ 
+becuase we have library 
+		langchain 
+		langgarph 
+		langsmith 
+		
+0 to expert level 
+every week i will take workshop -- pleas attend thats 
+i will assing some task on daily basis - please work 
+if you got any question immediatly dont ask pleas think a bit 
+		try to solve by yourself if you are unable to solve 
+		talk to our expert 
+		everyday class we will discussion at end of the session 
+		
+=== chatgpt, copilot 
+
+if your os -- mac , window 
+
+who ever expert in python, ai, data science, 
+
+90% of learne new to python, ml, ai, 
+python , frame, ai, gen ai, agenti 
+
+google -- vscode for windows or mac -- downlaod & install 
+
+generative ai -- ai generate code, text, 
+							user copy the code past in vs code then applicate 
+agentic ai -- agent generate code, wirte code, generate the application 
+
+vs code use by everyone means every technoloy 
+	c 
+	c++
+	java
+	datascientist
+	python 
+	gen ai devel 
+-----
+Extension -->
+------
+jupyter -- .ipynb 
+office viewer -- .doc, .xlcs, .pdf, 
+pylance -
+python 
+python debugger 
+
+3- system cmd -- check the path location (c:\user\admin ) 
+	vs code -- terminal -- path (c:\user\admin) 
+	
+after both terminal match manuall go to the folder location create a folder 
+		I create folder undert -- c:\user\admin -- create a folder 
+		
+		
+4- 		kindly spend some time to install and testing all the code and get confident 
+
+	vs code -->	
+				.ipynb 
+				.py 
+				
+	anaconda -
+				jupyternotebook 
+				
+		
+anaconda company who realeas python for datasceince, ai engineer, python devel, genai, agent ai 
+	jupyter
+	spyder 
+	jupyter power cell 
+	
+spyder 
+	.py 
+	
+vs code 
+		.ipynb
+		.py
+		
+google colab
+	.ipynb 
+		
+If you a got erron not angry calm down fix the error 
+
+3.10 would better 
+3.13, 3.14 -- 
+
+==== 3rd
+
+		
+		
+
+
+ 
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+====
+Youtube playlist : 
+https://www.youtube.com/playlist?list=PLVlQHNRLflP8Pt3wVlRWRaXZXi79cIwSq
+
+== ADMIN
+Online Admin Number's
++91 9133343369 Leena Mam Admin Only WhatsApp message 
++91 9154861173 Areef Admin Only WhatsApp message 
+For Offline Students 
+Admin Name: Bheem Sir 
+
+=== Paid Enrollment 
+without recording == 20,000 inr 
+with recording == 25,000 inr 
+
+============== Online Mentor Detail 
+Full Stack Data Science & AI Lab - 1
+Meeting Link: https://nareshit.zoom.us/j/86433658207
+Password: 112233
+====
+Full Stack Data Science & AI Lab - 2
+Meeting Link: https://nareshit.zoom.us/j/82068816627
+Password: 112233
+
+=====Join WhatsApp community == 
+https://chat.whatsapp.com/DYf1dmaFMe8D45WsLKmrC7
+
+===  software installation
+https://www.youtube.com/watch?v=PhIAQ8rE2xc&list=PLVlQHNRLflP9GN5rc8sBWnrV53DWAzfdn
+
+=== Google Drive:
+https://drive.google.com/drive/u/0/folders/1SSMdhATLDBxtuk0zRIt8mWfVZzGJ_LAm
+
+
+👉🏻 Backup Videos: 
+Day-1 https://youtu.be/Aeb65xbUtuQ
+Day-2 https://youtu.be/Z33v6T_asPA
+Day-3 https://youtu.be/tn5Yg9HBJBE
+Day-4 https://youtu.be/lZdSxB91eck
+=============================
+https://pages.razorpay.com/Naresh-IT-Hyd
+=============================
+Manual Bank Details 
+Bank Details :
+Name: Naresh i Technologies
+A/C No. 50200022639833     
+Bank: HDFC
+A/C Type: Current Account
+IFSC Code: HDFC0001627
+MICR Code: 500240035
+Branch Code: 001627
+Branch:  Ameerpet
+==========================
